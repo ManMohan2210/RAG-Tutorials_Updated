@@ -14,3 +14,4 @@ langgraph
 langsmith
 openai
 beautifulsoup4
+pandas
